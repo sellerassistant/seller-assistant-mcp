@@ -1,0 +1,30 @@
+{
+  "name": "seller-assistant",
+  "displayName": "Seller Assistant",
+  "version": "2.0.0",
+  "description": "Connect AI clients to Seller Assistant workflows for Amazon wholesale operations.",
+  "author": {
+    "name": "Seller Assistant"
+  },
+  "homepage": "https://www.sellerassistant.app/mcp/",
+  "repository": "https://github.com/sellerassistant/seller-assistant-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "seller-assistant",
+    "amazon",
+    "amazon-fba",
+    "wholesale",
+    "price-list",
+    "purchase-orders",
+    "repricer",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "amazon",
+    "ecommerce",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

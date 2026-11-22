@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Seller Assistant">
+    <rect width="256" height="256" rx="30" fill="#FFFFFF"/>
+    <rect x="47" y="67" width="128" height="31" rx="4" fill="#FF3A3A"/>
+    <rect x="47" y="113" width="156" height="31" rx="4" fill="#FF3A3A"/>
+    <rect x="47" y="159" width="103" height="31" rx="4" fill="#0E081A"/>
+</svg>
