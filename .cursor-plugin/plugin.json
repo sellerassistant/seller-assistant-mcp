@@ -6,10 +6,10 @@
   "author": {
     "name": "Seller Assistant"
   },
-  "homepage": "https://www.sellerassistant.app/mcp/",
+  "homepage": "https://www.sellerassistant.app/",
   "repository": "https://github.com/sellerassistant/seller-assistant-mcp",
   "license": "MIT",
-  "logo": "assets/logo.svg",
+  "logo": "assets/logo.png",
   "keywords": [
     "seller-assistant",
     "amazon",
