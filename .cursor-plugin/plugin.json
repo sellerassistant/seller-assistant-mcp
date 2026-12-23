@@ -1,8 +1,8 @@
 {
   "name": "seller-assistant",
   "displayName": "Seller Assistant",
-  "version": "2.0.0",
-  "description": "Connect AI clients to Seller Assistant workflows for Amazon wholesale operations.",
+  "version": "2.2.0",
+  "description": "Check products, brands, and supplier price lists for Amazon wholesale, find suppliers, check selling restrictions, and review profit and repricing with Seller Assistant.",
   "author": {
     "name": "Seller Assistant"
   },
@@ -15,6 +15,8 @@
     "amazon",
     "amazon-fba",
     "wholesale",
+    "sourcing",
+    "suppliers",
     "price-list",
     "purchase-orders",
     "repricer",
@@ -26,5 +28,6 @@
     "ecommerce",
     "mcp"
   ],
+  "skills": "./skills/",
   "mcpServers": "./mcp.json"
 }

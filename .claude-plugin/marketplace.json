@@ -1,0 +1,15 @@
+{
+  "name": "seller-assistant",
+  "description": "Seller Assistant skills and MCP server for Amazon wholesale sellers.",
+  "owner": {
+    "name": "Seller Assistant"
+  },
+  "plugins": [
+    {
+      "name": "seller-assistant",
+      "source": "./",
+      "description": "Check products, brands, and supplier price lists for Amazon wholesale, find suppliers, check selling restrictions, and review profit and repricing with Seller Assistant.",
+      "category": "productivity"
+    }
+  ]
+}

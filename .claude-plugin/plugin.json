@@ -1,0 +1,22 @@
+{
+  "name": "seller-assistant",
+  "displayName": "Seller Assistant",
+  "version": "2.2.0",
+  "description": "Check products, brands, and supplier price lists for Amazon wholesale, find suppliers, check selling restrictions, and review profit and repricing with Seller Assistant.",
+  "author": {
+    "name": "Seller Assistant",
+    "url": "https://www.sellerassistant.app"
+  },
+  "homepage": "https://www.sellerassistant.app/mcp/",
+  "repository": "https://github.com/sellerassistant/seller-assistant-mcp",
+  "license": "MIT",
+  "keywords": [
+    "amazon",
+    "amazon-fba",
+    "wholesale",
+    "sourcing",
+    "suppliers",
+    "price-list",
+    "mcp"
+  ]
+}
